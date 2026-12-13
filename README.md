@@ -69,3 +69,4 @@ Yes, the sequence and modulation rates follow the host tempo when sync is enable
 Native Instruments and The Finger are trademarks of Native Instruments GmbH. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Native Instruments.
 
 <!-- m:35541dce14 -->
+
